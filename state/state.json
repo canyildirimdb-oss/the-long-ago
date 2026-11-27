@@ -1,5 +1,43 @@
 {
-  "scheduled": [],
+  "episodes": {},
   "recent_structures": [],
-  "topics": {}
+  "scheduled": [],
+  "topics": {
+    "524621fa": {
+      "title": "What Was It Like to Guard the Han Dynasty Frontier?",
+      "pitch": "Drawn directly from excavated wooden administrative slips, this reveals the gritty, mundane daily life and lonely desert shifts of a conscripted soldier on the edge of the Gobi in 100 BCE.",
+      "status": "proposed",
+      "attempts": 0
+    },
+    "fc5c78f2": {
+      "title": "What Did a 14th-Century Cairo Street Cook Actually Sell?",
+      "pitch": "Step into the world's most populous medieval city using Mamluk market-inspection records to see the cheap, fast, and surprisingly regulated meals everyday laborers bought on the street.",
+      "status": "proposed",
+      "attempts": 0
+    },
+    "376ae8de": {
+      "title": "How Did Medieval Peasants Keep Clean Without Running Water?",
+      "pitch": "Bust the 'dirty dark ages' myth by examining the wood-ash lyes, linen linens, and grooming routines that 13th-century English villagers used to wash grime away without indoor taps.",
+      "status": "proposed",
+      "attempts": 0
+    },
+    "e38cd3dc": {
+      "title": "What Was It Like to Be a Scribe in 15th-Century Timbuktu?",
+      "pitch": "Follow an ordinary West African copyist battling dry desert winds, sourcing costly imported paper, and mixing soot ink to make an everyday living in the Mali Empire's scholarly quarter.",
+      "status": "proposed",
+      "attempts": 0
+    },
+    "d29f31c8": {
+      "title": "How Did Incan Herders Sleep at -10°C in the Andes?",
+      "pitch": "Explore how 15th-century Andean pastoralists survived brutal high-altitude freezes using thick woven textiles, sunken stone hearths, and freeze-dried rations recorded in early colonial chronicles.",
+      "status": "proposed",
+      "attempts": 0
+    },
+    "3208e2e6": {
+      "title": "Why You Couldn't Get a Full Night's Sleep in Ancient Rome",
+      "pitch": "Use legal records, archaeological digs, and tenant complaints to experience the unrelenting noise, crowded multi-story tenements, and nighttime street chaos of 1st-century Rome.",
+      "status": "proposed",
+      "attempts": 0
+    }
+  }
 }
