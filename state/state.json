@@ -1,11 +1,106 @@
 {
+  "recent_styles": [
+    "doodle",
+    "doodle"
+  ],
+  "scheduled": [],
   "recent_structures": [
-    "lifetime"
+    "lifetime",
+    "year"
   ],
   "episodes": {
+    "20261201-3208e2e6-a1": {
+      "slug": "20261201-3208e2e6-a1",
+      "type": "episode",
+      "topic": "Why You Couldn't Get a Full Night's Sleep in Ancient Rome",
+      "title": "Why You Couldn't Get a Full Night's Sleep in Ancient Rome",
+      "title_options": [
+        "Why You Couldn't Get a Full Night's Sleep in Ancient Rome",
+        "What Did Ancient Roman Nights Actually Sound Like?",
+        "Why Nobody Could Sleep in Ancient Rome"
+      ],
+      "structure": "year",
+      "minutes": 14.0,
+      "visual_style": "doodle",
+      "hook_options": [
+        {
+          "text": "Tonight, you will slide under clean sheets, shut your double-paned windows, and expect eight uninterrupted hours of dark and silence. Now rewind nineteen centuries to an imperial city of one million souls. A carpenter named Marcus lies awake on a thin straw mattress, feeling the floorboards shudder as iron-shod wheels violently screech across basalt street stones directly beneath his shuttered window. Everyone assumes ancient nights were peaceful sanctuaries from modern noise. But Roman municipal statutes, archaeological apartment ruins, and bitter personal letters tell a completely different story. Why was a full night of deep sleep an impossible luxury in the heart of the Roman Empire?",
+          "score": 9.0,
+          "why": "Follows the formula precisely, uses vivid sensory details, and poses a strong, honest question."
+        },
+        {
+          "text": "Right now, you probably take a quiet bedroom completely for granted. A closed door keeps the world outside. Rewind nineteen hundred years to a sweltering night in imperial Rome. Marcus, a plebeian carpenter, jolts awake as the wooden beams of his third-floor apartment vibrate. Down in the narrow alley below, teamsters scream at stuck oxen while iron cart tires grind across volcanic rock. We tend to imagine the pre-industrial past falling into tranquil, starlit silence at sunset. Yet ancient building excavations and surviving legal codes reveal an urban nightscape of unyielding chaos. What made sleep so astonishingly elusive for an ordinary Roman?",
+          "score": 9.0,
+          "why": "Excellent pacing, strong imagery, and strict adherence to the requested formula."
+        },
+        {
+          "text": "This morning, you woke up refreshed in a temperature-controlled room without hearing your neighbors breathe. Now rewind nineteen hundred years into a crowded Roman tenement. Marcus, an ordinary woodworker, stares into the dark as his floor shudders. Directly below his thin wooden shutters, iron-rimmed wagon wheels scrape deafeningly across volcanic basalt paving stones. We picture life before electricity as slow, quiet, and governed by gentle darkness. Surviving court laws, street excavations, and the frantic complaints of Roman writers prove otherwise. What really kept a million ordinary Romans awake until dawn?",
+          "score": 9.0,
+          "why": "Very strong sensory details and excellent execution of the five-step formula."
+        }
+      ],
+      "archival": 0,
+      "format": "motion",
+      "fact_check": "3 düzeltme uygulandı",
+      "description": "Imagine lying awake on a thin straw mattress in a crowded apartment block, feeling the floorboards shudder as iron-rimmed freight wagons screech across cobblestones directly beneath your window. In imperial Rome during the second century, getting eight hours of uninterrupted sleep was an impossible luxury for the working poor.\n\nFrom municipal laws that banned daytime traffic to unglazed windows, biting bedbugs, and airborne chamber pots, night in the ancient metropolis was a chaotic gauntlet of sound, smell, and danger. Explore the daily reality of Roman insulae and discover why silence was a private commodity reserved only for the wealthy.\n\nChapters:\n0:00 Spring: The Law of the Iron Wheels\n4:11 Summer: Heat, Vermin, and the Fear of Fire\n7:29 Autumn: Black Streets, Chamber Pots, and Fever\n11:02 Winter: The Festival Roar and the Race for Dawn\n\nSources and further reading:\n- Aldrete, Gregory S., *Daily Life in the Roman City: Rome, Pompeii, and Ostia* (2004).\n- Balsdon, J.P.V.D., *Life and Leisure in Ancient Rome* (1969).\n- Casson, Lionel, *Daily Life in Ancient Rome* (1998).\n- Garnsey, Peter, *Famine and Food Supply in the Graeco-Roman World* (1988).\n- MacMullen, Ramsay, *Roman Social Relations: 50 B.C. to A.D. 284* (1974).\n- Yegül, Fikret, *Baths and Bathing in Classical Antiquity* (1992).\n\nMade with AI: illustrations are AI-generated artistic reconstructions, not historical images, and the narration is AI-voiced. The script is AI-assisted, based on published historical scholarship and checked by an automated fact-check pass; it may still contain mistakes, so please check important details in published scholarship and tell us in the comments if you spot an error.\n\n#history #dailylife #thelongago",
+      "tags": [
+        "ancient rome",
+        "roman history",
+        "daily life in ancient rome",
+        "roman empire",
+        "history explainer",
+        "how ancient romans lived",
+        "roman insula",
+        "ancient rome sleep",
+        "history documentary",
+        "ordinary life in history",
+        "roman everyday life",
+        "life in ancient rome",
+        "ancient noise pollution",
+        "history",
+        "daily life in history",
+        "history documentary",
+        "medieval life",
+        "ancient history",
+        "sleep history"
+      ],
+      "shorts": [
+        {
+          "file": "short0.mp4",
+          "title": "Why Ancient Rome Was Louder at Night #shorts"
+        },
+        {
+          "file": "short1.mp4",
+          "title": "The Deadliest Weapon in Ancient Rome #shorts"
+        },
+        {
+          "file": "short2.mp4",
+          "title": "Why Emperor Augustus Slept Underground #shorts"
+        },
+        {
+          "file": "short3.mp4",
+          "title": "How Romans Fought Bedbugs #shorts"
+        }
+      ],
+      "status": "produced",
+      "created": "2026-12-01T12:12:32.849059+00:00",
+      "topic_id": "3208e2e6",
+      "release_tag": "ep-20261201-3208e2e6-a1",
+      "review_issue": 4
+    },
     "20261127-d29f31c8-a1": {
-      "slug": "20261127-d29f31c8-a1",
-      "release_tag": "ep-20261127-d29f31c8-a1",
+      "topic_id": "d29f31c8",
+      "archival": 0,
+      "minutes": 13.9,
+      "created": "2026-11-27T01:54:16.295533+00:00",
+      "structure": "lifetime",
+      "title_options": [
+        "How Did Incan Herders Survive -10°C Without Firewood?",
+        "Why You Couldn't Sleep on the Floor in the Incan Andes",
+        "What Incan Shepherds Actually Slept On at -10°C"
+      ],
+      "title": "How Did Incan Herders Survive -10°C Without Firewood?",
+      "status": "produced",
       "shorts": [
         {
           "file": "short0.mp4",
@@ -24,11 +119,12 @@
           "title": "The Incan Sling That Replaced Shouting #shorts"
         }
       ],
-      "title_options": [
-        "How Did Incan Herders Survive -10°C Without Firewood?",
-        "Why You Couldn't Sleep on the Floor in the Incan Andes",
-        "What Incan Shepherds Actually Slept On at -10°C"
-      ],
+      "fact_check": "0 düzeltme uygulandı",
+      "description": "High on the wind-swept Andean plateau around the year 1490, night temperatures regularly plunged to ten below zero. With forty percent less oxygen and not a single tree for firewood, survival seemed biologically impossible. Yet common Incan herders, known as the micheq, did not just endure the sub-zero dark; they engineered precise ways to thrive inside tiny, windowless stone huts.\n\nFrom thermal double-stone walls and deep ichu grass thatch to smoldering llama dung and elevated sleeping benches that bypassed lethal floor drafts, daily life in the high puna was a masterclass in thermal thrift. Here is what ordinary families did to keep their blood flowing and their children alive until dawn.\n\nChapters:\n0:00 The Frost on the Swaddle\n2:54 The Sling and the Smoldering Hearth\n5:34 The Law of the Fleece\n8:26 The Architecture of the Cold\n11:23 Surviving the Midnight Freeze\n\nSources and further reading:\n- Cobo, Bernabé, *Historia del Nuevo Mundo* (1653; modern trans. Roland Hamilton, 1990)\n- Murra, John V., *The Economic Organization of the Inka State* (1980)\n- Salomon, Frank, *Native Lords of Quito in the Age of the Incas* (1986)\n\nMade with AI: illustrations are AI-generated artistic reconstructions, not historical images, and the narration is AI-voiced. The script is AI-assisted, based on published historical scholarship and checked by an automated fact-check pass; it may still contain mistakes, so please check important details in published scholarship and tell us in the comments if you spot an error.\n\n#history #dailylife #thelongago",
+      "format": "motion",
+      "release_tag": "ep-20261127-d29f31c8-a1",
+      "slug": "20261127-d29f31c8-a1",
+      "visual_style": "doodle",
       "tags": [
         "incan empire",
         "inca herders",
@@ -68,100 +164,87 @@
           "why": ""
         }
       ],
-      "status": "produced",
-      "created": "2026-11-27T01:54:16.295533+00:00",
-      "type": "episode",
-      "topic_id": "d29f31c8",
-      "visual_style": "doodle",
-      "structure": "lifetime",
-      "archival": 0,
-      "title": "How Did Incan Herders Survive -10°C Without Firewood?",
       "review_issue": 2,
-      "topic": "How Did Incan Herders Sleep at -10°C in the Andes?",
-      "description": "High on the wind-swept Andean plateau around the year 1490, night temperatures regularly plunged to ten below zero. With forty percent less oxygen and not a single tree for firewood, survival seemed biologically impossible. Yet common Incan herders, known as the micheq, did not just endure the sub-zero dark; they engineered precise ways to thrive inside tiny, windowless stone huts.\n\nFrom thermal double-stone walls and deep ichu grass thatch to smoldering llama dung and elevated sleeping benches that bypassed lethal floor drafts, daily life in the high puna was a masterclass in thermal thrift. Here is what ordinary families did to keep their blood flowing and their children alive until dawn.\n\nChapters:\n0:00 The Frost on the Swaddle\n2:54 The Sling and the Smoldering Hearth\n5:34 The Law of the Fleece\n8:26 The Architecture of the Cold\n11:23 Surviving the Midnight Freeze\n\nSources and further reading:\n- Cobo, Bernabé, *Historia del Nuevo Mundo* (1653; modern trans. Roland Hamilton, 1990)\n- Murra, John V., *The Economic Organization of the Inka State* (1980)\n- Salomon, Frank, *Native Lords of Quito in the Age of the Incas* (1986)\n\nMade with AI: illustrations are AI-generated artistic reconstructions, not historical images, and the narration is AI-voiced. The script is AI-assisted, based on published historical scholarship and checked by an automated fact-check pass; it may still contain mistakes, so please check important details in published scholarship and tell us in the comments if you spot an error.\n\n#history #dailylife #thelongago",
-      "fact_check": "0 düzeltme uygulandı",
-      "minutes": 13.9,
-      "format": "motion"
+      "type": "episode",
+      "topic": "How Did Incan Herders Sleep at -10°C in the Andes?"
     }
   },
-  "recent_styles": [
-    "doodle"
-  ],
-  "scheduled": [],
   "topics": {
-    "d29f31c8": {
-      "attempts": 1,
-      "title": "How Did Incan Herders Sleep at -10°C in the Andes?",
-      "work_slug": "20261127-d29f31c8-a1",
-      "pitch": "Explore how 15th-century Andean pastoralists survived brutal high-altitude freezes using thick woven textiles, sunken stone hearths, and freeze-dried rations recorded in early colonial chronicles.",
-      "pauses": 0,
-      "status": "produced"
+    "4ef23bfc": {
+      "attempts": 0,
+      "title": "What Did Ordinary Families Eat in 10th-Century Baghdad?",
+      "status": "proposed",
+      "pitch": "Using Abbasid market inspector handbooks and family wage records, this episode reveals the fragrant stews, flatbreads, and street-cart chickpeas that actually filled everyday dinner bowls during the Islamic Golden Age."
+    },
+    "362b1ebd": {
+      "attempts": 0,
+      "title": "How Did Edo Commoners Survive 35°C Summers Without AC?",
+      "status": "proposed",
+      "pitch": "Viewers will discover how 18th-century Tokyo apartment renters combated sweltering humidity using architectural wind tunnels, street sprinklers, and bamboo sleeping mats documented in municipal records."
     },
     "376ae8de": {
       "attempts": 0,
       "title": "How Did Medieval Peasants Keep Clean Without Running Water?",
-      "pitch": "Bust the 'dirty dark ages' myth by examining the wood-ash lyes, linen linens, and grooming routines that 13th-century English villagers used to wash grime away without indoor taps.",
-      "status": "proposed"
+      "status": "proposed",
+      "pitch": "Bust the 'dirty dark ages' myth by examining the wood-ash lyes, linen linens, and grooming routines that 13th-century English villagers used to wash grime away without indoor taps."
     },
     "fc5c78f2": {
       "attempts": 0,
       "title": "What Did a 14th-Century Cairo Street Cook Actually Sell?",
-      "pitch": "Step into the world's most populous medieval city using Mamluk market-inspection records to see the cheap, fast, and surprisingly regulated meals everyday laborers bought on the street.",
-      "status": "proposed"
+      "status": "proposed",
+      "pitch": "Step into the world's most populous medieval city using Mamluk market-inspection records to see the cheap, fast, and surprisingly regulated meals everyday laborers bought on the street."
+    },
+    "300c13bc": {
+      "attempts": 0,
+      "title": "Why You Wouldn't Last a Day as an Aztec Porter",
+      "status": "proposed",
+      "pitch": "Drawing on tribute codices and Spanish eyewitness logs, this episode walks viewers through the brutal reality of the tlamemeh who carried 50-pound cargo loads across 30 miles of mountain terrain entirely on foot."
     },
     "e38cd3dc": {
       "attempts": 0,
       "title": "What Was It Like to Be a Scribe in 15th-Century Timbuktu?",
-      "pitch": "Follow an ordinary West African copyist battling dry desert winds, sourcing costly imported paper, and mixing soot ink to make an everyday living in the Mali Empire's scholarly quarter.",
-      "status": "proposed"
-    },
-    "300c13bc": {
-      "title": "Why You Wouldn't Last a Day as an Aztec Porter",
-      "pitch": "Drawing on tribute codices and Spanish eyewitness logs, this episode walks viewers through the brutal reality of the tlamemeh who carried 50-pound cargo loads across 30 miles of mountain terrain entirely on foot.",
       "status": "proposed",
-      "attempts": 0
-    },
-    "9b4b099a": {
-      "title": "Why Did Ancient Egyptian Quarrymen Call in Sick?",
-      "pitch": "A 3,200-year-old limestone attendance tablet from Deir el-Medina reveals the surprisingly relatable excuses royal tomb builders used to skip work, from brewing ritual beer to caring for a sick wife.",
-      "status": "proposed",
-      "attempts": 0
-    },
-    "c3165391": {
-      "title": "How Did Renaissance Venice Get Fresh Water in a Salt Lagoon?",
-      "pitch": "This explainer uncovers how hundreds of underground sand filters built beneath the city's public squares turned murky rain runoff into clean drinking water for over 150,000 islanders.",
-      "status": "proposed",
-      "attempts": 0
-    },
-    "9d47b0f8": {
-      "title": "Why Nobody Wanted to Do Laundry in 18th-Century Paris",
-      "pitch": "Viewers will learn why washing linen in pre-revolutionary Paris was one of the city's most feared trades, requiring days of scalding caustic lye treatments and knee-deep scrubbing in the freezing Seine.",
-      "status": "proposed",
-      "attempts": 0
-    },
-    "362b1ebd": {
-      "title": "How Did Edo Commoners Survive 35°C Summers Without AC?",
-      "pitch": "Viewers will discover how 18th-century Tokyo apartment renters combated sweltering humidity using architectural wind tunnels, street sprinklers, and bamboo sleeping mats documented in municipal records.",
-      "status": "proposed",
-      "attempts": 0
-    },
-    "4ef23bfc": {
-      "title": "What Did Ordinary Families Eat in 10th-Century Baghdad?",
-      "pitch": "Using Abbasid market inspector handbooks and family wage records, this episode reveals the fragrant stews, flatbreads, and street-cart chickpeas that actually filled everyday dinner bowls during the Islamic Golden Age.",
-      "status": "proposed",
-      "attempts": 0
+      "pitch": "Follow an ordinary West African copyist battling dry desert winds, sourcing costly imported paper, and mixing soot ink to make an everyday living in the Mali Empire's scholarly quarter."
     },
     "524621fa": {
       "attempts": 0,
       "title": "What Was It Like to Guard the Han Dynasty Frontier?",
-      "pitch": "Drawn directly from excavated wooden administrative slips, this reveals the gritty, mundane daily life and lonely desert shifts of a conscripted soldier on the edge of the Gobi in 100 BCE.",
-      "status": "proposed"
+      "status": "proposed",
+      "pitch": "Drawn directly from excavated wooden administrative slips, this reveals the gritty, mundane daily life and lonely desert shifts of a conscripted soldier on the edge of the Gobi in 100 BCE."
+    },
+    "9d47b0f8": {
+      "attempts": 0,
+      "title": "Why Nobody Wanted to Do Laundry in 18th-Century Paris",
+      "status": "proposed",
+      "pitch": "Viewers will learn why washing linen in pre-revolutionary Paris was one of the city's most feared trades, requiring days of scalding caustic lye treatments and knee-deep scrubbing in the freezing Seine."
+    },
+    "d29f31c8": {
+      "attempts": 1,
+      "work_slug": "20261127-d29f31c8-a1",
+      "title": "How Did Incan Herders Sleep at -10°C in the Andes?",
+      "pauses": 0,
+      "status": "produced",
+      "pitch": "Explore how 15th-century Andean pastoralists survived brutal high-altitude freezes using thick woven textiles, sunken stone hearths, and freeze-dried rations recorded in early colonial chronicles."
+    },
+    "c3165391": {
+      "attempts": 0,
+      "title": "How Did Renaissance Venice Get Fresh Water in a Salt Lagoon?",
+      "status": "proposed",
+      "pitch": "This explainer uncovers how hundreds of underground sand filters built beneath the city's public squares turned murky rain runoff into clean drinking water for over 150,000 islanders."
     },
     "3208e2e6": {
-      "attempts": 0,
+      "attempts": 1,
+      "work_slug": "20261201-3208e2e6-a1",
       "title": "Why You Couldn't Get a Full Night's Sleep in Ancient Rome",
-      "pitch": "Use legal records, archaeological digs, and tenant complaints to experience the unrelenting noise, crowded multi-story tenements, and nighttime street chaos of 1st-century Rome.",
-      "status": "proposed"
+      "pauses": 0,
+      "status": "produced",
+      "pitch": "Use legal records, archaeological digs, and tenant complaints to experience the unrelenting noise, crowded multi-story tenements, and nighttime street chaos of 1st-century Rome."
+    },
+    "9b4b099a": {
+      "attempts": 0,
+      "title": "Why Did Ancient Egyptian Quarrymen Call in Sick?",
+      "status": "proposed",
+      "pitch": "A 3,200-year-old limestone attendance tablet from Deir el-Medina reveals the surprisingly relatable excuses royal tomb builders used to skip work, from brewing ritual beer to caring for a sick wife."
     }
   }
 }
