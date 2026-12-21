@@ -1,9 +1,414 @@
 {
+  "scheduled": [],
+  "topics": {
+    "5ba32422": {
+      "title": "How Did 17th-Century Londoners Keep Food Fresh Without a Fridge?",
+      "attempts": 0,
+      "pitch": "Viewers explore the pungent, labor-intensive home chemistry of potting butter in earthenware, salt-crusting beef, and submerging cheeses in brine to beat hot summer spoilage.",
+      "status": "proposed"
+    },
+    "76037320": {
+      "title": "What Did Londoners Actually Do at Night in Pitch Darkness?",
+      "attempts": 0,
+      "pitch": "Explore how 16th-century city dwellers navigated unlit alleys using cheap tallow dips, hired torchboys, and church bells while avoiding open gutters and curfews.",
+      "status": "proposed"
+    },
+    "5cbaa88f": {
+      "title": "What Was It Like to Work in a Mughal Imperial Kitchen?",
+      "attempts": 0,
+      "pitch": "Viewers step into the scorching, chaotic shift of hundreds of ordinary bakers, spice-grinders, and water-carriers feeding thousands daily under the meticulous records of the Ain-i-Akbari.",
+      "status": "proposed"
+    },
+    "ef644f20": {
+      "title": "What Was It Like to Guide a 19th-Century Sahara Salt Caravan?",
+      "attempts": 0,
+      "pitch": "Follow a Tuareg caravan leader navigating thousands of pack camels across shifting dunes through nighttime star reckoning, dry dates, and tightly rationed water bags.",
+      "status": "proposed"
+    },
+    "ad588374": {
+      "title": "Why Did Medieval Europeans Wake Up at 2 A.M. Every Night?",
+      "attempts": 0,
+      "pitch": "Viewers learn the forgotten routine of 'second sleep,' using coroner rolls and domestic diaries to uncover what ordinary villagers quietly did during the pitch-black hour between dreams.",
+      "status": "proposed"
+    },
+    "362b1ebd": {
+      "work_slug": "20261203-362b1ebd-a1",
+      "title": "How Did Edo Commoners Survive 35°C Summers Without AC?",
+      "pauses": 0,
+      "attempts": 1,
+      "pitch": "Viewers will discover how 18th-century Tokyo apartment renters combated sweltering humidity using architectural wind tunnels, street sprinklers, and bamboo sleeping mats documented in municipal records.",
+      "status": "produced"
+    },
+    "2709a912": {
+      "title": "How Did Ordinary Families Live on Angkor's Swelling Lakes?",
+      "attempts": 0,
+      "pitch": "See how 12th-century Khmer fishermen and rice farmers adapted their entire domestic lives to floating bamboo rafts and 30-foot seasonal monsoon floods recorded in stone reliefs.",
+      "status": "proposed"
+    },
+    "e38cd3dc": {
+      "title": "What Was It Like to Be a Scribe in 15th-Century Timbuktu?",
+      "attempts": 0,
+      "pitch": "Follow an ordinary West African copyist battling dry desert winds, sourcing costly imported paper, and mixing soot ink to make an everyday living in the Mali Empire's scholarly quarter.",
+      "status": "proposed"
+    },
+    "3208e2e6": {
+      "work_slug": "20261201-3208e2e6-a1",
+      "title": "Why You Couldn't Get a Full Night's Sleep in Ancient Rome",
+      "pauses": 0,
+      "attempts": 1,
+      "pitch": "Use legal records, archaeological digs, and tenant complaints to experience the unrelenting noise, crowded multi-story tenements, and nighttime street chaos of 1st-century Rome.",
+      "status": "produced"
+    },
+    "4ef23bfc": {
+      "title": "What Did Ordinary Families Eat in 10th-Century Baghdad?",
+      "attempts": 0,
+      "pitch": "Using Abbasid market inspector handbooks and family wage records, this episode reveals the fragrant stews, flatbreads, and street-cart chickpeas that actually filled everyday dinner bowls during the Islamic Golden Age.",
+      "status": "proposed"
+    },
+    "c3165391": {
+      "title": "How Did Renaissance Venice Get Fresh Water in a Salt Lagoon?",
+      "attempts": 0,
+      "pitch": "This explainer uncovers how hundreds of underground sand filters built beneath the city's public squares turned murky rain runoff into clean drinking water for over 150,000 islanders.",
+      "status": "proposed"
+    },
+    "9d47b0f8": {
+      "title": "Why Nobody Wanted to Do Laundry in 18th-Century Paris",
+      "attempts": 0,
+      "pitch": "Viewers will learn why washing linen in pre-revolutionary Paris was one of the city's most feared trades, requiring days of scalding caustic lye treatments and knee-deep scrubbing in the freezing Seine.",
+      "status": "proposed"
+    },
+    "376ae8de": {
+      "title": "How Did Medieval Peasants Keep Clean Without Running Water?",
+      "attempts": 0,
+      "pitch": "Bust the 'dirty dark ages' myth by examining the wood-ash lyes, linen linens, and grooming routines that 13th-century English villagers used to wash grime away without indoor taps.",
+      "status": "proposed"
+    },
+    "8802ecfb": {
+      "title": "What Was It Like to Work in a Medieval Moroccan Tannery?",
+      "pitch": "Viewers will experience the punishing daily reality of 14th-century Fez leatherworkers who soaked waist-deep in pigeon dung and limestone vats, backed by surviving municipal guild inspections.",
+      "status": "proposed",
+      "attempts": 0
+    },
+    "3bd2ac36": {
+      "work_slug": "20261217-3bd2ac36-a1",
+      "title": "Why Did Ancient Sumerian Laborers Drink 3 Liters of Beer a Day?",
+      "pauses": 0,
+      "attempts": 1,
+      "pitch": "Viewers will learn why thick, soupy barley ale was the safest and most calorie-dense fuel for canal workers, backed by surviving cuneiform wage and ration tablets.",
+      "status": "in_progress"
+    },
+    "dfad3ddb": {
+      "title": "How Did Polynesian Voyagers Keep Fresh Water for 3,000 Miles?",
+      "pitch": "Viewers will uncover the ingenious provisioning logistics of open-ocean catamarans, where carved gourd canteens, unripe drinking coconuts, and woven sail collectors sustained human life across vast oceanic deserts.",
+      "status": "proposed",
+      "attempts": 0
+    },
+    "5a515505": {
+      "title": "Why Did Silk Road Merchants Never Sleep Alone in a Caravanserai?",
+      "pitch": "Viewers will peek inside the noisy, fortified desert motels of 13th-century Anatolia to learn how strict communal sleeping rules and sunset lockdowns kept traders from losing their cargo and their lives.",
+      "status": "proposed",
+      "attempts": 0
+    },
+    "300c13bc": {
+      "work_slug": "20261210-300c13bc-a2",
+      "title": "Why You Wouldn't Last a Day as an Aztec Porter",
+      "pauses": 0,
+      "attempts": 2,
+      "pitch": "Drawing on tribute codices and Spanish eyewitness logs, this episode walks viewers through the brutal reality of the tlamemeh who carried 50-pound cargo loads across 30 miles of mountain terrain entirely on foot.",
+      "status": "produced"
+    },
+    "524621fa": {
+      "title": "What Was It Like to Guard the Han Dynasty Frontier?",
+      "attempts": 0,
+      "pitch": "Drawn directly from excavated wooden administrative slips, this reveals the gritty, mundane daily life and lonely desert shifts of a conscripted soldier on the edge of the Gobi in 100 BCE.",
+      "status": "proposed"
+    },
+    "9b4b099a": {
+      "title": "Why Did Ancient Egyptian Quarrymen Call in Sick?",
+      "attempts": 0,
+      "pitch": "A 3,200-year-old limestone attendance tablet from Deir el-Medina reveals the surprisingly relatable excuses royal tomb builders used to skip work, from brewing ritual beer to caring for a sick wife.",
+      "status": "proposed"
+    },
+    "82cfc0e1": {
+      "work_slug": "20261215-82cfc0e1-a1",
+      "title": "How Did Swahili Sailors Survive 40 Days Across the Indian Ocean?",
+      "pauses": 0,
+      "attempts": 1,
+      "pitch": "Viewers will discover the cramped, monsoon-buffeted daily reality of ordinary merchant crews navigating between Kilwa and India on dried shark, rain catchment, and relentless bilge-bailing shifts.",
+      "status": "produced"
+    },
+    "779d21af": {
+      "title": "Why You Wouldn't Last an Hour Digging a Persian Qanat",
+      "attempts": 0,
+      "pitch": "Unpack the terrifying daily craft of medieval Iranian tunnelers who hand-dug subterranean aqueducts in total darkness, watching candle flames to detect lethal gas pockets.",
+      "status": "proposed"
+    },
+    "78e67168": {
+      "title": "How Did Iroquois Families Sleep at -20°C in Bark Longhouses?",
+      "pitch": "Viewers will discover the clever thermal physics, tiered cedar sleeping racks, and communal smoldering hearths that kept dozens of relatives warm through brutal northern winters without insulation.",
+      "status": "proposed",
+      "attempts": 0
+    },
+    "d29f31c8": {
+      "work_slug": "20261127-d29f31c8-a1",
+      "title": "How Did Incan Herders Sleep at -10°C in the Andes?",
+      "pauses": 0,
+      "attempts": 1,
+      "pitch": "Explore how 15th-century Andean pastoralists survived brutal high-altitude freezes using thick woven textiles, sunken stone hearths, and freeze-dried rations recorded in early colonial chronicles.",
+      "status": "produced"
+    },
+    "8846ed99": {
+      "title": "What Did an Ordinary Maya Family Actually Eat in a Day?",
+      "attempts": 0,
+      "pitch": "Drawing on extraordinary kitchen finds preserved intact under volcanic ash at Joya de Cerén, this reveals commoner meals far beyond basic maize, featuring chili-salted beans, cacao, and snails.",
+      "status": "proposed"
+    },
+    "b17b662f": {
+      "title": "Why Medieval Villagers Deeply Distrusted the Village Miller",
+      "pitch": "Viewers will explore manorial court rolls to see why peasants viewed the local miller as a legal extortionist who used modified wooden scoops to secretly steal flour from hungry neighbors.",
+      "status": "proposed",
+      "attempts": 0
+    },
+    "6b68d2ce": {
+      "title": "What Did 17th-Century Dutch Maids Actually Do All Day?",
+      "pitch": "Viewers will learn why foreign visitors were stunned by Amsterdam's hyper-clean homes, following a servant's grueling dawn-to-dusk routine through scrubbing contracts, sand floors, and strict domestic manuals.",
+      "status": "proposed",
+      "attempts": 0
+    },
+    "202d6617": {
+      "title": "How Did Cliff-Dwelling Puebloans Get Water in a Bone-Dry Desert?",
+      "attempts": 0,
+      "pitch": "Discover how 13th-century Mesa Verde families captured and purified every trickle of moisture using ingenious sand cisterns, seep collection pots, and canyon hydrology.",
+      "status": "proposed"
+    },
+    "fc5c78f2": {
+      "title": "What Did a 14th-Century Cairo Street Cook Actually Sell?",
+      "attempts": 0,
+      "pitch": "Step into the world's most populous medieval city using Mamluk market-inspection records to see the cheap, fast, and surprisingly regulated meals everyday laborers bought on the street.",
+      "status": "proposed"
+    },
+    "ba08f07d": {
+      "title": "How Did 18th-Century Korean Villagers Sleep at -15°C?",
+      "attempts": 0,
+      "pitch": "Viewers will learn how Joseon commoners engineered underfloor ondol flues beneath paper-lined rooms to survive freezing winters without succumbing to smoke or house fires.",
+      "status": "proposed"
+    }
+  },
+  "recent_styles": [
+    "doodle",
+    "doodle",
+    "doodle",
+    "doodle",
+    "doodle"
+  ],
   "episodes": {
+    "20261201-3208e2e6-a1": {
+      "hook_options": [
+        {
+          "text": "Tonight, you will slide under clean sheets, shut your double-paned windows, and expect eight uninterrupted hours of dark and silence. Now rewind nineteen centuries to an imperial city of one million souls. A carpenter named Marcus lies awake on a thin straw mattress, feeling the floorboards shudder as iron-shod wheels violently screech across basalt street stones directly beneath his shuttered window. Everyone assumes ancient nights were peaceful sanctuaries from modern noise. But Roman municipal statutes, archaeological apartment ruins, and bitter personal letters tell a completely different story. Why was a full night of deep sleep an impossible luxury in the heart of the Roman Empire?",
+          "score": 9.0,
+          "why": "Follows the formula precisely, uses vivid sensory details, and poses a strong, honest question."
+        },
+        {
+          "text": "Right now, you probably take a quiet bedroom completely for granted. A closed door keeps the world outside. Rewind nineteen hundred years to a sweltering night in imperial Rome. Marcus, a plebeian carpenter, jolts awake as the wooden beams of his third-floor apartment vibrate. Down in the narrow alley below, teamsters scream at stuck oxen while iron cart tires grind across volcanic rock. We tend to imagine the pre-industrial past falling into tranquil, starlit silence at sunset. Yet ancient building excavations and surviving legal codes reveal an urban nightscape of unyielding chaos. What made sleep so astonishingly elusive for an ordinary Roman?",
+          "score": 9.0,
+          "why": "Excellent pacing, strong imagery, and strict adherence to the requested formula."
+        },
+        {
+          "text": "This morning, you woke up refreshed in a temperature-controlled room without hearing your neighbors breathe. Now rewind nineteen hundred years into a crowded Roman tenement. Marcus, an ordinary woodworker, stares into the dark as his floor shudders. Directly below his thin wooden shutters, iron-rimmed wagon wheels scrape deafeningly across volcanic basalt paving stones. We picture life before electricity as slow, quiet, and governed by gentle darkness. Surviving court laws, street excavations, and the frantic complaints of Roman writers prove otherwise. What really kept a million ordinary Romans awake until dawn?",
+          "score": 9.0,
+          "why": "Very strong sensory details and excellent execution of the five-step formula."
+        }
+      ],
+      "fact_check": "3 düzeltme uygulandı",
+      "title_options": [
+        "Why You Couldn't Get a Full Night's Sleep in Ancient Rome",
+        "What Did Ancient Roman Nights Actually Sound Like?",
+        "Why Nobody Could Sleep in Ancient Rome"
+      ],
+      "archival": 0,
+      "topic_id": "3208e2e6",
+      "minutes": 14.0,
+      "shorts": [
+        {
+          "file": "short0.mp4",
+          "title": "Why Ancient Rome Was Louder at Night #shorts"
+        },
+        {
+          "file": "short1.mp4",
+          "title": "The Deadliest Weapon in Ancient Rome #shorts"
+        },
+        {
+          "file": "short2.mp4",
+          "title": "Why Emperor Augustus Slept Underground #shorts"
+        },
+        {
+          "file": "short3.mp4",
+          "title": "How Romans Fought Bedbugs #shorts"
+        }
+      ],
+      "title": "Why You Couldn't Get a Full Night's Sleep in Ancient Rome",
+      "type": "episode",
+      "structure": "year",
+      "slug": "20261201-3208e2e6-a1",
+      "tags": [
+        "ancient rome",
+        "roman history",
+        "daily life in ancient rome",
+        "roman empire",
+        "history explainer",
+        "how ancient romans lived",
+        "roman insula",
+        "ancient rome sleep",
+        "history documentary",
+        "ordinary life in history",
+        "roman everyday life",
+        "life in ancient rome",
+        "ancient noise pollution",
+        "history",
+        "daily life in history",
+        "history documentary",
+        "medieval life",
+        "ancient history",
+        "sleep history"
+      ],
+      "format": "motion",
+      "visual_style": "doodle",
+      "description": "Imagine lying awake on a thin straw mattress in a crowded apartment block, feeling the floorboards shudder as iron-rimmed freight wagons screech across cobblestones directly beneath your window. In imperial Rome during the second century, getting eight hours of uninterrupted sleep was an impossible luxury for the working poor.\n\nFrom municipal laws that banned daytime traffic to unglazed windows, biting bedbugs, and airborne chamber pots, night in the ancient metropolis was a chaotic gauntlet of sound, smell, and danger. Explore the daily reality of Roman insulae and discover why silence was a private commodity reserved only for the wealthy.\n\nChapters:\n0:00 Spring: The Law of the Iron Wheels\n4:11 Summer: Heat, Vermin, and the Fear of Fire\n7:29 Autumn: Black Streets, Chamber Pots, and Fever\n11:02 Winter: The Festival Roar and the Race for Dawn\n\nSources and further reading:\n- Aldrete, Gregory S., *Daily Life in the Roman City: Rome, Pompeii, and Ostia* (2004).\n- Balsdon, J.P.V.D., *Life and Leisure in Ancient Rome* (1969).\n- Casson, Lionel, *Daily Life in Ancient Rome* (1998).\n- Garnsey, Peter, *Famine and Food Supply in the Graeco-Roman World* (1988).\n- MacMullen, Ramsay, *Roman Social Relations: 50 B.C. to A.D. 284* (1974).\n- Yegül, Fikret, *Baths and Bathing in Classical Antiquity* (1992).\n\nMade with AI: illustrations are AI-generated artistic reconstructions, not historical images, and the narration is AI-voiced. The script is AI-assisted, based on published historical scholarship and checked by an automated fact-check pass; it may still contain mistakes, so please check important details in published scholarship and tell us in the comments if you spot an error.\n\n#history #dailylife #thelongago",
+      "release_tag": "ep-20261201-3208e2e6-a1",
+      "review_issue": 4,
+      "topic": "Why You Couldn't Get a Full Night's Sleep in Ancient Rome",
+      "status": "produced",
+      "created": "2026-12-01T12:12:32.849059+00:00"
+    },
+    "20261203-362b1ebd-a1": {
+      "hook_options": [
+        {
+          "text": "This afternoon, you duck into an air-conditioned room to escape a muggy thirty-five-degree heatwave. Now rewind to July 1835. In a swampy back alley of Edo, Shinroku wakes at four-thirty in the morning inside a stifling nine-square-meter tenement. Everyone assumes historical cities were shaded, breezy sanctuaries spared from urban heat. But samurai weather diaries and ward records reveal a choked metropolis baking under monsoon humidity. How did a million ordinary commoners survive when the air turned to soup?",
+          "score": 0,
+          "why": ""
+        },
+        {
+          "text": "Tonight, you will slide under a clean sheet and let a thermostat hum quietly in the background. Rewind to an August evening in 1838. Shinroku lies on damp woven straw in a low-city row house, watching heat radiate down from sun-baked roof tiles. We imagine pre-industrial summers were mild before asphalt trapped the sun. Meteorological logs and urban excavations prove Edo regularly reached thirty-five degrees in suffocating density. How did ordinary laborers endure nights when their own walls burned hot?",
+          "score": 0,
+          "why": ""
+        },
+        {
+          "text": "You open your refrigerator, grab an icy drink, and forget about the sweltering afternoon outside. Now rewind to 1835, into the delta flats of Fukagawa. Shinroku wipes sweat from his ribs and spends four precious copper coins on a cup of sweetened well water. People assume past generations simply suffered through the heat without any real options. Yet street encyclopedias and tenement registers describe an entire micro-economy built around daily cooling. How did poor tenants survive summer without a single cube of ice?",
+          "score": 0,
+          "why": ""
+        }
+      ],
+      "fact_check": "1 düzeltme uygulandı",
+      "title_options": [
+        "What Did Edo Commoners Do to Survive 35 Degree Summers?",
+        "Why You Wouldn't Last a Week in an Edo Summer Heatwave",
+        "What Happened When a Million People Baked in 1835 Edo"
+      ],
+      "archival": 1,
+      "topic_id": "362b1ebd",
+      "minutes": 12.2,
+      "shorts": [
+        {
+          "file": "short0.mp4",
+          "title": "Sleeping with a Bamboo Wife #shorts"
+        },
+        {
+          "file": "short1.mp4",
+          "title": "The Brutal Edo Public Bath #shorts"
+        },
+        {
+          "file": "short2.mp4",
+          "title": "Tricking Your Brain with Cold Cricket Sounds #shorts"
+        },
+        {
+          "file": "short3.mp4",
+          "title": "Why Edo Workers Slept on Neck Braces #shorts"
+        }
+      ],
+      "title": "What Did Edo Commoners Do to Survive 35 Degree Summers?",
+      "type": "episode",
+      "structure": "objects",
+      "slug": "20261203-362b1ebd-a1",
+      "tags": [
+        "Edo period",
+        "Japanese history",
+        "history documentary",
+        "daily life in history",
+        "historical survival",
+        "history of heat",
+        "Edo commoners",
+        "history of Japan",
+        "urban history",
+        "historical everyday life",
+        "old Tokyo",
+        "history of cooling",
+        "the long ago",
+        "history",
+        "daily life in history",
+        "history documentary",
+        "medieval life",
+        "ancient history",
+        "sleep history"
+      ],
+      "format": "motion",
+      "visual_style": "doodle",
+      "description": "Step back to July 1835 in the choked alleyways of Edo, Japan, where a million ordinary commoners faced stifling monsoon heatwaves without air conditioning. Discover the ingenious daily survival tactics of a day laborer named Shinroku, from bamboo reed blinds and street-splashing rituals to hollow bamboo pillows and fermented rice drinks.\n\nLearn how historical working-class residents navigated brutal urban temperatures through clever architecture, microclimate control, and sensory cooling tricks. This episode explores the everyday resilience of the past using real ward records, weather diaries, and sketches.\n\nChapters:\n0:00 The Nine-Square-Meter Oven\n3:58 Four Mon for a Cup of Cold Water\n6:25 The Smoke and the Bamboo Wife\n9:56 The Blue City on the River\n\nSources and further reading:\n- Hanley, Susan B., *Everyday Things in Premodern Japan: The Hidden Legacy of Material Culture* (1997)\n- Jinnai, Hidenobu, *Tokyo: A Spatial Anthropology* (1995)\n- Naito, Akira, *Edo, the City that Became Tokyo: An Illustrated History* (2003)\n- Seidensticker, Edward, *Low City, High City: Tokyo from Edo to the Earthquake* (1983)\n- Vaporis, Constantine N., *Voices of Early Modern Japan: Contemporary Accounts of Daily Life during the Age of the Shoguns* (2012)\n- Walker, Brett L., *A Concise History of Japan* (2015)\n\nPeriod pictures (real historical images, Wikimedia Commons):\n- 雪月花 隅田-Snow on the Sumida River (Sumida), from the series, Snow, Moon, and Flowers (Setsugekka) MET DP141240.jpg (Katsushika Hokusai, CC0): https://commons.wikimedia.org/wiki/File:%E9%9B%AA%E6%9C%88%E8%8A%B1_%E9%9A%85%E7%94%B0-Snow_on_the_Sumida_River_(Sumida),_from_the_series,_Snow,_Moon,_and_Flowers_(Setsugekka)_MET_DP141240.jpg\n\nMade with AI: most illustrations are AI-generated artistic reconstructions (the period pictures listed above are real), and the narration is AI-voiced. The script is AI-assisted, based on published historical scholarship and checked by an automated fact-check pass; it may still contain mistakes, so please check important details in published scholarship and tell us in the comments if you spot an error.\n\n#history #dailylife #thelongago",
+      "release_tag": "ep-20261203-362b1ebd-a1",
+      "review_issue": 5,
+      "topic": "How Did Edo Commoners Survive 35°C Summers Without AC?",
+      "status": "produced",
+      "created": "2026-12-03T12:26:49.139020+00:00"
+    },
     "20261210-300c13bc-a2": {
-      "slug": "20261210-300c13bc-a2",
-      "topic": "Why You Wouldn't Last a Day as an Aztec Porter",
+      "hook_options": [
+        {
+          "text": "This morning you rubbed a mild ache in your neck after sleeping on an improper pillow. Now rewind 600 years. You are tightening a wide maguey-fiber tumpline over your brow, bracing your legs as fifty pounds of cotton cloth settle onto your spinal column. You have twenty kilometers of mountain terrain to cover before sunset. Everyone assumes the Aztecs relied entirely on lake canoes and wheeled carts to build their empire. But forensic analysis of commoner bones tells a far more grueling story. Why wouldn't you last a day as an Aztec porter?",
+          "score": 10.0,
+          "why": "Near-perfect execution of the formula with exceptional tactile imagery and specific evidence naming."
+        },
+        {
+          "text": "This morning, a digital alarm jolted you out of sleep in a warm, climate-controlled room. You barely had to carry your own coffee to the table. Now rewind 600 years. You are standing in the predawn chill of the Basin of Mexico, tying a thick leather strap across your forehead. A fifty-pound wooden pack presses directly against your spine. Everyone assumes the Aztecs moved their empire on grand canals or draft beasts. But early colonial records and archaeological bone scans tell a much heavier story of human muscle. Why wouldn't you last a day as an Aztec porter?",
+          "score": 9.0,
+          "why": "Follows the formula precisely, uses vivid details, and ends with a strong open question."
+        },
+        {
+          "text": "This morning you laced up cushioned sneakers before stepping onto paved sidewalks for a short walk. Now rewind 600 years. You are standing in the freezing volcanic air outside Tenochtitlan, strapping yucca-fiber sandals to your feet. Before you lies a twenty-kilometer march over jagged rock, carrying a fifty-pound burden tied to your skull. Everyone assumes the great Aztec trade routes were traveled by horses or heavy carts. But bio-archaeology and early colonial trade records reveal a brutal physical reality. Why wouldn't you last a day as an Aztec porter?",
+          "score": 9.0,
+          "why": "Excellent pacing, vivid sensory details, and clear mention of the types of evidence."
+        }
+      ],
+      "fact_check": "3 düzeltme uygulandı",
+      "title_options": [
+        "Why You Wouldn't Last a Day as an Aztec Porter",
+        "What Did Carrying 50 Pounds All Day Do to Aztec Porters?",
+        "How Did the Aztecs Move Goods Without Draft Animals?"
+      ],
+      "archival": 0,
       "topic_id": "300c13bc",
+      "minutes": 14.2,
+      "shorts": [
+        {
+          "file": "short0.mp4",
+          "title": "The Brutal Toll on Aztec Skulls #shorts"
+        },
+        {
+          "file": "short1.mp4",
+          "title": "How Aztec Porters Burned 4,000 Calories #shorts"
+        },
+        {
+          "file": "short2.mp4",
+          "title": "Ancient Mexico's Genius Hip-Height Benches #shorts"
+        },
+        {
+          "file": "short3.mp4",
+          "title": "Why Chocolate Was Illegal for Aztec Porters #shorts"
+        }
+      ],
+      "title": "Why You Wouldn't Last a Day as an Aztec Porter",
+      "type": "episode",
+      "structure": "day",
+      "slug": "20261210-300c13bc-a2",
       "tags": [
         "aztec empire",
         "aztec daily life",
@@ -26,65 +431,64 @@
         "ancient history",
         "sleep history"
       ],
-      "visual_style": "doodle",
-      "status": "produced",
-      "type": "episode",
       "format": "motion",
-      "archival": 0,
-      "review_issue": 8,
-      "minutes": 14.2,
-      "hook_options": [
-        {
-          "text": "This morning you rubbed a mild ache in your neck after sleeping on an improper pillow. Now rewind 600 years. You are tightening a wide maguey-fiber tumpline over your brow, bracing your legs as fifty pounds of cotton cloth settle onto your spinal column. You have twenty kilometers of mountain terrain to cover before sunset. Everyone assumes the Aztecs relied entirely on lake canoes and wheeled carts to build their empire. But forensic analysis of commoner bones tells a far more grueling story. Why wouldn't you last a day as an Aztec porter?",
-          "score": 10.0,
-          "why": "Near-perfect execution of the formula with exceptional tactile imagery and specific evidence naming."
-        },
-        {
-          "text": "This morning, a digital alarm jolted you out of sleep in a warm, climate-controlled room. You barely had to carry your own coffee to the table. Now rewind 600 years. You are standing in the predawn chill of the Basin of Mexico, tying a thick leather strap across your forehead. A fifty-pound wooden pack presses directly against your spine. Everyone assumes the Aztecs moved their empire on grand canals or draft beasts. But early colonial records and archaeological bone scans tell a much heavier story of human muscle. Why wouldn't you last a day as an Aztec porter?",
-          "score": 9.0,
-          "why": "Follows the formula precisely, uses vivid details, and ends with a strong open question."
-        },
-        {
-          "text": "This morning you laced up cushioned sneakers before stepping onto paved sidewalks for a short walk. Now rewind 600 years. You are standing in the freezing volcanic air outside Tenochtitlan, strapping yucca-fiber sandals to your feet. Before you lies a twenty-kilometer march over jagged rock, carrying a fifty-pound burden tied to your skull. Everyone assumes the great Aztec trade routes were traveled by horses or heavy carts. But bio-archaeology and early colonial trade records reveal a brutal physical reality. Why wouldn't you last a day as an Aztec porter?",
-          "score": 9.0,
-          "why": "Excellent pacing, vivid sensory details, and clear mention of the types of evidence."
-        }
-      ],
+      "visual_style": "doodle",
       "description": "Long before Spanish ships arrived off the coast of Mexico, the Aztec Empire moved millions of pounds of trade goods without a single horse, ox, or wheeled cart. Instead, the entire imperial economy ran on the strained neck muscles and calloused feet of common porters known as tameme.\n\nStepping into the sandals of a 15th-century porter, we uncover the grueling reality of ancient trade routes around Tenochtitlan. From gulping cold corn flour to fuel 4,000-calorie marches to permanent skull deformities visible in commoner bones today, this episode explores what ordinary life was really like in the Valley of Mexico.\n\nChapters:\n0:00 The Predawn Departure\n2:57 The Uphill Pace\n5:40 The Roadside Rest\n8:34 Campfire Stories\n11:20 The Weight We Carry\n\nSources and further reading:\n- Bernal Díaz del Castillo, The True History of the Conquest of New Spain (1568)\n- Bernardino de Sahagún, Florentine Codex: General History of the Things of New Spain (1577)\n- Frances F. Berdan, Aztec Imperial Strategies (1996)\n- Michael E. Smith, The Aztecs (2012)\n- Caroline Dodds Pennock, Bonds of Blood: Gender and Social Life in Antebellum Aztec Mexico (2008)\n\nMade with AI: illustrations are AI-generated artistic reconstructions, not historical images, and the narration is AI-voiced. The script is AI-assisted, based on published historical scholarship and checked by an automated fact-check pass; it may still contain mistakes, so please check important details in published scholarship and tell us in the comments if you spot an error.\n\n#history #dailylife #thelongago",
-      "title_options": [
-        "Why You Wouldn't Last a Day as an Aztec Porter",
-        "What Did Carrying 50 Pounds All Day Do to Aztec Porters?",
-        "How Did the Aztecs Move Goods Without Draft Animals?"
-      ],
-      "title": "Why You Wouldn't Last a Day as an Aztec Porter",
       "release_tag": "ep-20261210-300c13bc-a2",
-      "shorts": [
-        {
-          "file": "short0.mp4",
-          "title": "The Brutal Toll on Aztec Skulls #shorts"
-        },
-        {
-          "file": "short1.mp4",
-          "title": "How Aztec Porters Burned 4,000 Calories #shorts"
-        },
-        {
-          "file": "short2.mp4",
-          "title": "Ancient Mexico's Genius Hip-Height Benches #shorts"
-        },
-        {
-          "file": "short3.mp4",
-          "title": "Why Chocolate Was Illegal for Aztec Porters #shorts"
-        }
-      ],
-      "fact_check": "3 düzeltme uygulandı",
-      "structure": "day",
+      "review_issue": 8,
+      "topic": "Why You Wouldn't Last a Day as an Aztec Porter",
+      "status": "produced",
       "created": "2026-12-10T11:31:24.226500+00:00"
     },
     "20261215-82cfc0e1-a1": {
-      "slug": "20261215-82cfc0e1-a1",
-      "topic": "How Did Swahili Sailors Survive 40 Days Across the Indian Ocean?",
+      "hook_options": [
+        {
+          "text": "Tonight you will pour a cold glass of water from the tap without thinking twice. Now rewind six hundred years. Out in the Indian Ocean, a teenage deckhand named Hamisi is standing knee-deep in dark, lukewarm bilge water that reeks of rotting shark oil, passing up a heavy leather bucket. Everyone assumes surviving a month on open water took massive, iron-bolted ships. But maritime excavations show his vessel did not contain a single nail. How did ordinary Swahili sailors actually survive forty days across the sea in a boat stitched together with coconut string?",
+          "score": 9.5,
+          "why": "Excellent use of all formula steps, vivid sensory details, and a sharp open question backed by real excavation evidence."
+        },
+        {
+          "text": "Today you grabbed lunch from the fridge, barely glancing at the expiration date. Now rewind six hundred years. A deckhand named Hamisi sits on an open timber deck off the East African coast, chewing sun-dried shark that smells like pure ammonia. Everyone assumes early sailors survived entirely on luck and rotten rations. Yet coastal excavations and merchant accounts reveal a fiercely calculated system of preservation. How did a Swahili crew survive forty days on the Indian Ocean with no fresh water taps and a cooking fire balanced in a sandbox?",
+          "score": 9.0,
+          "why": "Very strong sensory details and excellent formula execution, though the ending question is slightly wordy."
+        },
+        {
+          "text": "Right now, you are sitting in a room that stays completely still. Now rewind six hundred years. A deckhand named Hamisi is trying to sleep on top of rough mangrove logs, his body rolling with every swell as seawater weeps through the seams inches beneath his head. Everyone assumes cross-ocean voyages back then were rare, terrifying accidents undertaken by lost explorers. But archaeological finds and recovered ship timbers prove this was a routine annual commute. How did ordinary Swahili sailors endure forty sleepless days across the ocean in a boat that never stopped leaking?",
+          "score": 9.0,
+          "why": "Great tension and vivid imagery; perfectly follows the structure with a compelling and specific open question."
+        }
+      ],
+      "fact_check": "2 düzeltme uygulandı",
+      "title_options": [
+        "Why You Wouldn't Last a Week on a Medieval Sewn Ship",
+        "How Did Swahili Sailors Cross an Ocean With Zero Nails?",
+        "What Happened on a 40-Day Indian Ocean Crossing in 1400?"
+      ],
+      "archival": 0,
       "topic_id": "82cfc0e1",
-      "visual_style": "doodle",
+      "minutes": 14.0,
+      "shorts": [
+        {
+          "file": "short0.mp4",
+          "title": "Why Medieval Ships Were Stitched With Coconut String #shorts"
+        },
+        {
+          "file": "short1.mp4",
+          "title": "How Sailors Navigated Using Only Their Teeth #shorts"
+        },
+        {
+          "file": "short2.mp4",
+          "title": "How Ancient Sailors Smelled the Ocean Floor #shorts"
+        },
+        {
+          "file": "short3.mp4",
+          "title": "Surviving on One Cup of Water in the Tropics #shorts"
+        }
+      ],
+      "title": "Why You Wouldn't Last a Week on a Medieval Sewn Ship",
+      "type": "episode",
+      "structure": "myths",
+      "slug": "20261215-82cfc0e1-a1",
       "tags": [
         "swahili coast history",
         "indian ocean trade",
@@ -107,221 +511,64 @@
         "ancient history",
         "sleep history"
       ],
-      "type": "episode",
-      "status": "produced",
       "format": "motion",
-      "archival": 0,
-      "review_issue": 10,
-      "minutes": 14.0,
-      "hook_options": [
-        {
-          "text": "Tonight you will pour a cold glass of water from the tap without thinking twice. Now rewind six hundred years. Out in the Indian Ocean, a teenage deckhand named Hamisi is standing knee-deep in dark, lukewarm bilge water that reeks of rotting shark oil, passing up a heavy leather bucket. Everyone assumes surviving a month on open water took massive, iron-bolted ships. But maritime excavations show his vessel did not contain a single nail. How did ordinary Swahili sailors actually survive forty days across the sea in a boat stitched together with coconut string?",
-          "score": 9.5,
-          "why": "Excellent use of all formula steps, vivid sensory details, and a sharp open question backed by real excavation evidence."
-        },
-        {
-          "text": "Today you grabbed lunch from the fridge, barely glancing at the expiration date. Now rewind six hundred years. A deckhand named Hamisi sits on an open timber deck off the East African coast, chewing sun-dried shark that smells like pure ammonia. Everyone assumes early sailors survived entirely on luck and rotten rations. Yet coastal excavations and merchant accounts reveal a fiercely calculated system of preservation. How did a Swahili crew survive forty days on the Indian Ocean with no fresh water taps and a cooking fire balanced in a sandbox?",
-          "score": 9.0,
-          "why": "Very strong sensory details and excellent formula execution, though the ending question is slightly wordy."
-        },
-        {
-          "text": "Right now, you are sitting in a room that stays completely still. Now rewind six hundred years. A deckhand named Hamisi is trying to sleep on top of rough mangrove logs, his body rolling with every swell as seawater weeps through the seams inches beneath his head. Everyone assumes cross-ocean voyages back then were rare, terrifying accidents undertaken by lost explorers. But archaeological finds and recovered ship timbers prove this was a routine annual commute. How did ordinary Swahili sailors endure forty sleepless days across the ocean in a boat that never stopped leaking?",
-          "score": 9.0,
-          "why": "Great tension and vivid imagery; perfectly follows the structure with a compelling and specific open question."
-        }
-      ],
-      "title_options": [
-        "Why You Wouldn't Last a Week on a Medieval Sewn Ship",
-        "How Did Swahili Sailors Cross an Ocean With Zero Nails?",
-        "What Happened on a 40-Day Indian Ocean Crossing in 1400?"
-      ],
+      "visual_style": "doodle",
       "description": "Six hundred years ago, young East African deckhands sailed two thousand miles across the open Indian Ocean aboard the mtepe, a cargo vessel constructed from wild mango wood and held together entirely by coconut fiber twine. Without a single iron nail in the hull, these crews battled weeping seams, knee-deep bilge slush, and blistering equatorial heat on an unrelenting crossing from the Swahili coast to the ports of Gujarat.\n\nIn this episode, we step aboard an ordinary medieval dhow to explore how ordinary deckhands survived. From rationing a single cup of fresh water a day and chewing sun-dried shark meat to navigating by the stars using a wooden card held tight between their teeth, discover the raw ingenuity and daily labor behind one of the medieval world's greatest maritime trade networks.\n\nChapters:\n0:00 The Ship Held Together by Coconut Rope\n2:54 One Pint of Water and Salted Shark\n5:44 The Twenty-Four-Hour Bilge Watch\n8:24 Reading the Ocean with String and Teeth\n11:16 The Reef and the Market\n\nSources and further reading:\n- Agius, Dionisius A., *In the Wake of the Dhow: The Art of Traditional Boatbuilding in the Western Indian Ocean* (2002)\n- Chittick, Neville, *Kilwa: An Islamic Trading City on the East African Coast* (1974)\n- Horton, Mark and John Middleton, *The Swahili: The Social Landscape of a Mercantile Society* (2000)\n- Sheriff, Abdul, *Dhow Cultures of the Indian Ocean: Cosmopolitanism, Commerce and Islam* (2010)\n- Wynne-Jones, Stephanie, *A Material Culture: Consumption and Materiality on the Coast of Pre-colonial East Africa* (2016)\n\nMade with AI: illustrations are AI-generated artistic reconstructions, not historical images, and the narration is AI-voiced. The script is AI-assisted, based on published historical scholarship and checked by an automated fact-check pass; it may still contain mistakes, so please check important details in published scholarship and tell us in the comments if you spot an error.\n\n#history #dailylife #thelongago",
-      "title": "Why You Wouldn't Last a Week on a Medieval Sewn Ship",
       "release_tag": "ep-20261215-82cfc0e1-a1",
-      "shorts": [
-        {
-          "file": "short0.mp4",
-          "title": "Why Medieval Ships Were Stitched With Coconut String #shorts"
-        },
-        {
-          "file": "short1.mp4",
-          "title": "How Sailors Navigated Using Only Their Teeth #shorts"
-        },
-        {
-          "file": "short2.mp4",
-          "title": "How Ancient Sailors Smelled the Ocean Floor #shorts"
-        },
-        {
-          "file": "short3.mp4",
-          "title": "Surviving on One Cup of Water in the Tropics #shorts"
-        }
-      ],
-      "fact_check": "2 düzeltme uygulandı",
-      "structure": "myths",
+      "review_issue": 10,
+      "topic": "How Did Swahili Sailors Survive 40 Days Across the Indian Ocean?",
+      "status": "produced",
       "created": "2026-12-15T11:48:17.695573+00:00"
     },
-    "20261201-3208e2e6-a1": {
-      "slug": "20261201-3208e2e6-a1",
-      "topic": "Why You Couldn't Get a Full Night's Sleep in Ancient Rome",
-      "topic_id": "3208e2e6",
-      "tags": [
-        "ancient rome",
-        "roman history",
-        "daily life in ancient rome",
-        "roman empire",
-        "history explainer",
-        "how ancient romans lived",
-        "roman insula",
-        "ancient rome sleep",
-        "history documentary",
-        "ordinary life in history",
-        "roman everyday life",
-        "life in ancient rome",
-        "ancient noise pollution",
-        "history",
-        "daily life in history",
-        "history documentary",
-        "medieval life",
-        "ancient history",
-        "sleep history"
-      ],
-      "visual_style": "doodle",
-      "status": "produced",
-      "type": "episode",
-      "format": "motion",
-      "archival": 0,
-      "review_issue": 4,
-      "minutes": 14.0,
-      "hook_options": [
-        {
-          "text": "Tonight, you will slide under clean sheets, shut your double-paned windows, and expect eight uninterrupted hours of dark and silence. Now rewind nineteen centuries to an imperial city of one million souls. A carpenter named Marcus lies awake on a thin straw mattress, feeling the floorboards shudder as iron-shod wheels violently screech across basalt street stones directly beneath his shuttered window. Everyone assumes ancient nights were peaceful sanctuaries from modern noise. But Roman municipal statutes, archaeological apartment ruins, and bitter personal letters tell a completely different story. Why was a full night of deep sleep an impossible luxury in the heart of the Roman Empire?",
-          "score": 9.0,
-          "why": "Follows the formula precisely, uses vivid sensory details, and poses a strong, honest question."
-        },
-        {
-          "text": "Right now, you probably take a quiet bedroom completely for granted. A closed door keeps the world outside. Rewind nineteen hundred years to a sweltering night in imperial Rome. Marcus, a plebeian carpenter, jolts awake as the wooden beams of his third-floor apartment vibrate. Down in the narrow alley below, teamsters scream at stuck oxen while iron cart tires grind across volcanic rock. We tend to imagine the pre-industrial past falling into tranquil, starlit silence at sunset. Yet ancient building excavations and surviving legal codes reveal an urban nightscape of unyielding chaos. What made sleep so astonishingly elusive for an ordinary Roman?",
-          "score": 9.0,
-          "why": "Excellent pacing, strong imagery, and strict adherence to the requested formula."
-        },
-        {
-          "text": "This morning, you woke up refreshed in a temperature-controlled room without hearing your neighbors breathe. Now rewind nineteen hundred years into a crowded Roman tenement. Marcus, an ordinary woodworker, stares into the dark as his floor shudders. Directly below his thin wooden shutters, iron-rimmed wagon wheels scrape deafeningly across volcanic basalt paving stones. We picture life before electricity as slow, quiet, and governed by gentle darkness. Surviving court laws, street excavations, and the frantic complaints of Roman writers prove otherwise. What really kept a million ordinary Romans awake until dawn?",
-          "score": 9.0,
-          "why": "Very strong sensory details and excellent execution of the five-step formula."
-        }
-      ],
-      "description": "Imagine lying awake on a thin straw mattress in a crowded apartment block, feeling the floorboards shudder as iron-rimmed freight wagons screech across cobblestones directly beneath your window. In imperial Rome during the second century, getting eight hours of uninterrupted sleep was an impossible luxury for the working poor.\n\nFrom municipal laws that banned daytime traffic to unglazed windows, biting bedbugs, and airborne chamber pots, night in the ancient metropolis was a chaotic gauntlet of sound, smell, and danger. Explore the daily reality of Roman insulae and discover why silence was a private commodity reserved only for the wealthy.\n\nChapters:\n0:00 Spring: The Law of the Iron Wheels\n4:11 Summer: Heat, Vermin, and the Fear of Fire\n7:29 Autumn: Black Streets, Chamber Pots, and Fever\n11:02 Winter: The Festival Roar and the Race for Dawn\n\nSources and further reading:\n- Aldrete, Gregory S., *Daily Life in the Roman City: Rome, Pompeii, and Ostia* (2004).\n- Balsdon, J.P.V.D., *Life and Leisure in Ancient Rome* (1969).\n- Casson, Lionel, *Daily Life in Ancient Rome* (1998).\n- Garnsey, Peter, *Famine and Food Supply in the Graeco-Roman World* (1988).\n- MacMullen, Ramsay, *Roman Social Relations: 50 B.C. to A.D. 284* (1974).\n- Yegül, Fikret, *Baths and Bathing in Classical Antiquity* (1992).\n\nMade with AI: illustrations are AI-generated artistic reconstructions, not historical images, and the narration is AI-voiced. The script is AI-assisted, based on published historical scholarship and checked by an automated fact-check pass; it may still contain mistakes, so please check important details in published scholarship and tell us in the comments if you spot an error.\n\n#history #dailylife #thelongago",
-      "title_options": [
-        "Why You Couldn't Get a Full Night's Sleep in Ancient Rome",
-        "What Did Ancient Roman Nights Actually Sound Like?",
-        "Why Nobody Could Sleep in Ancient Rome"
-      ],
-      "title": "Why You Couldn't Get a Full Night's Sleep in Ancient Rome",
-      "release_tag": "ep-20261201-3208e2e6-a1",
-      "shorts": [
-        {
-          "file": "short0.mp4",
-          "title": "Why Ancient Rome Was Louder at Night #shorts"
-        },
-        {
-          "file": "short1.mp4",
-          "title": "The Deadliest Weapon in Ancient Rome #shorts"
-        },
-        {
-          "file": "short2.mp4",
-          "title": "Why Emperor Augustus Slept Underground #shorts"
-        },
-        {
-          "file": "short3.mp4",
-          "title": "How Romans Fought Bedbugs #shorts"
-        }
-      ],
-      "fact_check": "3 düzeltme uygulandı",
-      "structure": "year",
-      "created": "2026-12-01T12:12:32.849059+00:00"
-    },
-    "20261203-362b1ebd-a1": {
-      "slug": "20261203-362b1ebd-a1",
-      "topic": "How Did Edo Commoners Survive 35°C Summers Without AC?",
-      "topic_id": "362b1ebd",
-      "tags": [
-        "Edo period",
-        "Japanese history",
-        "history documentary",
-        "daily life in history",
-        "historical survival",
-        "history of heat",
-        "Edo commoners",
-        "history of Japan",
-        "urban history",
-        "historical everyday life",
-        "old Tokyo",
-        "history of cooling",
-        "the long ago",
-        "history",
-        "daily life in history",
-        "history documentary",
-        "medieval life",
-        "ancient history",
-        "sleep history"
-      ],
-      "visual_style": "doodle",
-      "status": "produced",
-      "type": "episode",
-      "format": "motion",
-      "archival": 1,
-      "review_issue": 5,
-      "minutes": 12.2,
-      "hook_options": [
-        {
-          "text": "This afternoon, you duck into an air-conditioned room to escape a muggy thirty-five-degree heatwave. Now rewind to July 1835. In a swampy back alley of Edo, Shinroku wakes at four-thirty in the morning inside a stifling nine-square-meter tenement. Everyone assumes historical cities were shaded, breezy sanctuaries spared from urban heat. But samurai weather diaries and ward records reveal a choked metropolis baking under monsoon humidity. How did a million ordinary commoners survive when the air turned to soup?",
-          "score": 0,
-          "why": ""
-        },
-        {
-          "text": "Tonight, you will slide under a clean sheet and let a thermostat hum quietly in the background. Rewind to an August evening in 1838. Shinroku lies on damp woven straw in a low-city row house, watching heat radiate down from sun-baked roof tiles. We imagine pre-industrial summers were mild before asphalt trapped the sun. Meteorological logs and urban excavations prove Edo regularly reached thirty-five degrees in suffocating density. How did ordinary laborers endure nights when their own walls burned hot?",
-          "score": 0,
-          "why": ""
-        },
-        {
-          "text": "You open your refrigerator, grab an icy drink, and forget about the sweltering afternoon outside. Now rewind to 1835, into the delta flats of Fukagawa. Shinroku wipes sweat from his ribs and spends four precious copper coins on a cup of sweetened well water. People assume past generations simply suffered through the heat without any real options. Yet street encyclopedias and tenement registers describe an entire micro-economy built around daily cooling. How did poor tenants survive summer without a single cube of ice?",
-          "score": 0,
-          "why": ""
-        }
-      ],
-      "description": "Step back to July 1835 in the choked alleyways of Edo, Japan, where a million ordinary commoners faced stifling monsoon heatwaves without air conditioning. Discover the ingenious daily survival tactics of a day laborer named Shinroku, from bamboo reed blinds and street-splashing rituals to hollow bamboo pillows and fermented rice drinks.\n\nLearn how historical working-class residents navigated brutal urban temperatures through clever architecture, microclimate control, and sensory cooling tricks. This episode explores the everyday resilience of the past using real ward records, weather diaries, and sketches.\n\nChapters:\n0:00 The Nine-Square-Meter Oven\n3:58 Four Mon for a Cup of Cold Water\n6:25 The Smoke and the Bamboo Wife\n9:56 The Blue City on the River\n\nSources and further reading:\n- Hanley, Susan B., *Everyday Things in Premodern Japan: The Hidden Legacy of Material Culture* (1997)\n- Jinnai, Hidenobu, *Tokyo: A Spatial Anthropology* (1995)\n- Naito, Akira, *Edo, the City that Became Tokyo: An Illustrated History* (2003)\n- Seidensticker, Edward, *Low City, High City: Tokyo from Edo to the Earthquake* (1983)\n- Vaporis, Constantine N., *Voices of Early Modern Japan: Contemporary Accounts of Daily Life during the Age of the Shoguns* (2012)\n- Walker, Brett L., *A Concise History of Japan* (2015)\n\nPeriod pictures (real historical images, Wikimedia Commons):\n- 雪月花 隅田-Snow on the Sumida River (Sumida), from the series, Snow, Moon, and Flowers (Setsugekka) MET DP141240.jpg (Katsushika Hokusai, CC0): https://commons.wikimedia.org/wiki/File:%E9%9B%AA%E6%9C%88%E8%8A%B1_%E9%9A%85%E7%94%B0-Snow_on_the_Sumida_River_(Sumida),_from_the_series,_Snow,_Moon,_and_Flowers_(Setsugekka)_MET_DP141240.jpg\n\nMade with AI: most illustrations are AI-generated artistic reconstructions (the period pictures listed above are real), and the narration is AI-voiced. The script is AI-assisted, based on published historical scholarship and checked by an automated fact-check pass; it may still contain mistakes, so please check important details in published scholarship and tell us in the comments if you spot an error.\n\n#history #dailylife #thelongago",
-      "title_options": [
-        "What Did Edo Commoners Do to Survive 35 Degree Summers?",
-        "Why You Wouldn't Last a Week in an Edo Summer Heatwave",
-        "What Happened When a Million People Baked in 1835 Edo"
-      ],
-      "title": "What Did Edo Commoners Do to Survive 35 Degree Summers?",
-      "release_tag": "ep-20261203-362b1ebd-a1",
-      "shorts": [
-        {
-          "file": "short0.mp4",
-          "title": "Sleeping with a Bamboo Wife #shorts"
-        },
-        {
-          "file": "short1.mp4",
-          "title": "The Brutal Edo Public Bath #shorts"
-        },
-        {
-          "file": "short2.mp4",
-          "title": "Tricking Your Brain with Cold Cricket Sounds #shorts"
-        },
-        {
-          "file": "short3.mp4",
-          "title": "Why Edo Workers Slept on Neck Braces #shorts"
-        }
-      ],
-      "fact_check": "1 düzeltme uygulandı",
-      "structure": "objects",
-      "created": "2026-12-03T12:26:49.139020+00:00"
-    },
     "20261127-d29f31c8-a1": {
-      "slug": "20261127-d29f31c8-a1",
-      "topic": "How Did Incan Herders Sleep at -10°C in the Andes?",
+      "hook_options": [
+        {
+          "text": "You step out of the shower and nudge your thermostat up a degree because the hallway feels slightly brisk. Now rewind six hundred years. High in the Andes, the night air drops to ten below zero. A herder curls on a stone platform inside a tiny, windowless hut while the grass outside turns to brittle glass. Everyone assumes these people simply suffered through the dark or possessed mystical resilience. But excavated stone settlements tell a very different story. How did Incan herders actually sleep through sub-zero nights on a treeless plateau?",
+          "score": 0,
+          "why": ""
+        },
+        {
+          "text": "Tonight you pull a duvet to your chin, shut the window, and sleep in total comfort. Now rewind six hundred years. Outside a low stone hut on the windswept puna, the air plunges to minus ten degrees. Inside, an Incan family lies pressed together on an elevated stone ledge. We tend to imagine high-altitude herders shivering through raw, primitive misery. Yet archaeological surveys and preserved textiles reveal an ingenious thermal science. What kept pastoralists alive through hundreds of freezing nights without any wood to burn?",
+          "score": 0,
+          "why": ""
+        },
+        {
+          "text": "This morning you kicked off your warm sheets and walked across a heated floor. Now rewind six hundred years. At four thousand meters in the Andes, dawn breaks over a world locked in solid ice. An Incan herder sits up on an unheated stone ledge, breath freezing in the dark. Everyone assumes these mountain watchers endured endless misery or suffered constant frostbite. But excavated huts and preserved woven blankets tell a different story. How did an ordinary family stay warm through brutal Andean nights without a single log of firewood?",
+          "score": 0,
+          "why": ""
+        }
+      ],
+      "fact_check": "0 düzeltme uygulandı",
+      "title_options": [
+        "How Did Incan Herders Survive -10°C Without Firewood?",
+        "Why You Couldn't Sleep on the Floor in the Incan Andes",
+        "What Incan Shepherds Actually Slept On at -10°C"
+      ],
+      "archival": 0,
       "topic_id": "d29f31c8",
+      "minutes": 13.9,
+      "shorts": [
+        {
+          "file": "short0.mp4",
+          "title": "Why Incan Herders Never Slept on the Floor #shorts"
+        },
+        {
+          "file": "short1.mp4",
+          "title": "Why Incan Alpacas Couldn't Eat at Dawn #shorts"
+        },
+        {
+          "file": "short2.mp4",
+          "title": "How the Incas Made Fire Without Wood #shorts"
+        },
+        {
+          "file": "short3.mp4",
+          "title": "The Incan Sling That Replaced Shouting #shorts"
+        }
+      ],
+      "title": "How Did Incan Herders Survive -10°C Without Firewood?",
+      "type": "episode",
+      "structure": "lifetime",
+      "slug": "20261127-d29f31c8-a1",
       "tags": [
         "incan empire",
         "inca herders",
@@ -344,58 +591,13 @@
         "ancient history",
         "sleep history"
       ],
-      "visual_style": "doodle",
-      "status": "produced",
-      "type": "episode",
       "format": "motion",
-      "archival": 0,
-      "review_issue": 2,
-      "minutes": 13.9,
-      "hook_options": [
-        {
-          "text": "You step out of the shower and nudge your thermostat up a degree because the hallway feels slightly brisk. Now rewind six hundred years. High in the Andes, the night air drops to ten below zero. A herder curls on a stone platform inside a tiny, windowless hut while the grass outside turns to brittle glass. Everyone assumes these people simply suffered through the dark or possessed mystical resilience. But excavated stone settlements tell a very different story. How did Incan herders actually sleep through sub-zero nights on a treeless plateau?",
-          "score": 0,
-          "why": ""
-        },
-        {
-          "text": "Tonight you pull a duvet to your chin, shut the window, and sleep in total comfort. Now rewind six hundred years. Outside a low stone hut on the windswept puna, the air plunges to minus ten degrees. Inside, an Incan family lies pressed together on an elevated stone ledge. We tend to imagine high-altitude herders shivering through raw, primitive misery. Yet archaeological surveys and preserved textiles reveal an ingenious thermal science. What kept pastoralists alive through hundreds of freezing nights without any wood to burn?",
-          "score": 0,
-          "why": ""
-        },
-        {
-          "text": "This morning you kicked off your warm sheets and walked across a heated floor. Now rewind six hundred years. At four thousand meters in the Andes, dawn breaks over a world locked in solid ice. An Incan herder sits up on an unheated stone ledge, breath freezing in the dark. Everyone assumes these mountain watchers endured endless misery or suffered constant frostbite. But excavated huts and preserved woven blankets tell a different story. How did an ordinary family stay warm through brutal Andean nights without a single log of firewood?",
-          "score": 0,
-          "why": ""
-        }
-      ],
+      "visual_style": "doodle",
       "description": "High on the wind-swept Andean plateau around the year 1490, night temperatures regularly plunged to ten below zero. With forty percent less oxygen and not a single tree for firewood, survival seemed biologically impossible. Yet common Incan herders, known as the micheq, did not just endure the sub-zero dark; they engineered precise ways to thrive inside tiny, windowless stone huts.\n\nFrom thermal double-stone walls and deep ichu grass thatch to smoldering llama dung and elevated sleeping benches that bypassed lethal floor drafts, daily life in the high puna was a masterclass in thermal thrift. Here is what ordinary families did to keep their blood flowing and their children alive until dawn.\n\nChapters:\n0:00 The Frost on the Swaddle\n2:54 The Sling and the Smoldering Hearth\n5:34 The Law of the Fleece\n8:26 The Architecture of the Cold\n11:23 Surviving the Midnight Freeze\n\nSources and further reading:\n- Cobo, Bernabé, *Historia del Nuevo Mundo* (1653; modern trans. Roland Hamilton, 1990)\n- Murra, John V., *The Economic Organization of the Inka State* (1980)\n- Salomon, Frank, *Native Lords of Quito in the Age of the Incas* (1986)\n\nMade with AI: illustrations are AI-generated artistic reconstructions, not historical images, and the narration is AI-voiced. The script is AI-assisted, based on published historical scholarship and checked by an automated fact-check pass; it may still contain mistakes, so please check important details in published scholarship and tell us in the comments if you spot an error.\n\n#history #dailylife #thelongago",
-      "title_options": [
-        "How Did Incan Herders Survive -10°C Without Firewood?",
-        "Why You Couldn't Sleep on the Floor in the Incan Andes",
-        "What Incan Shepherds Actually Slept On at -10°C"
-      ],
-      "title": "How Did Incan Herders Survive -10°C Without Firewood?",
       "release_tag": "ep-20261127-d29f31c8-a1",
-      "shorts": [
-        {
-          "file": "short0.mp4",
-          "title": "Why Incan Herders Never Slept on the Floor #shorts"
-        },
-        {
-          "file": "short1.mp4",
-          "title": "Why Incan Alpacas Couldn't Eat at Dawn #shorts"
-        },
-        {
-          "file": "short2.mp4",
-          "title": "How the Incas Made Fire Without Wood #shorts"
-        },
-        {
-          "file": "short3.mp4",
-          "title": "The Incan Sling That Replaced Shouting #shorts"
-        }
-      ],
-      "fact_check": "0 düzeltme uygulandı",
-      "structure": "lifetime",
+      "review_issue": 2,
+      "topic": "How Did Incan Herders Sleep at -10°C in the Andes?",
+      "status": "produced",
       "created": "2026-11-27T01:54:16.295533+00:00"
     }
   },
@@ -405,171 +607,5 @@
     "objects",
     "day",
     "myths"
-  ],
-  "topics": {
-    "ad588374": {
-      "attempts": 0,
-      "title": "Why Did Medieval Europeans Wake Up at 2 A.M. Every Night?",
-      "pitch": "Viewers learn the forgotten routine of 'second sleep,' using coroner rolls and domestic diaries to uncover what ordinary villagers quietly did during the pitch-black hour between dreams.",
-      "status": "proposed"
-    },
-    "2709a912": {
-      "attempts": 0,
-      "title": "How Did Ordinary Families Live on Angkor's Swelling Lakes?",
-      "pitch": "See how 12th-century Khmer fishermen and rice farmers adapted their entire domestic lives to floating bamboo rafts and 30-foot seasonal monsoon floods recorded in stone reliefs.",
-      "status": "proposed"
-    },
-    "5ba32422": {
-      "attempts": 0,
-      "title": "How Did 17th-Century Londoners Keep Food Fresh Without a Fridge?",
-      "pitch": "Viewers explore the pungent, labor-intensive home chemistry of potting butter in earthenware, salt-crusting beef, and submerging cheeses in brine to beat hot summer spoilage.",
-      "status": "proposed"
-    },
-    "9d47b0f8": {
-      "attempts": 0,
-      "title": "Why Nobody Wanted to Do Laundry in 18th-Century Paris",
-      "pitch": "Viewers will learn why washing linen in pre-revolutionary Paris was one of the city's most feared trades, requiring days of scalding caustic lye treatments and knee-deep scrubbing in the freezing Seine.",
-      "status": "proposed"
-    },
-    "8846ed99": {
-      "attempts": 0,
-      "title": "What Did an Ordinary Maya Family Actually Eat in a Day?",
-      "pitch": "Drawing on extraordinary kitchen finds preserved intact under volcanic ash at Joya de Cerén, this reveals commoner meals far beyond basic maize, featuring chili-salted beans, cacao, and snails.",
-      "status": "proposed"
-    },
-    "524621fa": {
-      "attempts": 0,
-      "title": "What Was It Like to Guard the Han Dynasty Frontier?",
-      "pitch": "Drawn directly from excavated wooden administrative slips, this reveals the gritty, mundane daily life and lonely desert shifts of a conscripted soldier on the edge of the Gobi in 100 BCE.",
-      "status": "proposed"
-    },
-    "376ae8de": {
-      "attempts": 0,
-      "title": "How Did Medieval Peasants Keep Clean Without Running Water?",
-      "pitch": "Bust the 'dirty dark ages' myth by examining the wood-ash lyes, linen linens, and grooming routines that 13th-century English villagers used to wash grime away without indoor taps.",
-      "status": "proposed"
-    },
-    "d29f31c8": {
-      "work_slug": "20261127-d29f31c8-a1",
-      "attempts": 1,
-      "title": "How Did Incan Herders Sleep at -10°C in the Andes?",
-      "pauses": 0,
-      "pitch": "Explore how 15th-century Andean pastoralists survived brutal high-altitude freezes using thick woven textiles, sunken stone hearths, and freeze-dried rations recorded in early colonial chronicles.",
-      "status": "produced"
-    },
-    "5cbaa88f": {
-      "attempts": 0,
-      "title": "What Was It Like to Work in a Mughal Imperial Kitchen?",
-      "pitch": "Viewers step into the scorching, chaotic shift of hundreds of ordinary bakers, spice-grinders, and water-carriers feeding thousands daily under the meticulous records of the Ain-i-Akbari.",
-      "status": "proposed"
-    },
-    "779d21af": {
-      "attempts": 0,
-      "title": "Why You Wouldn't Last an Hour Digging a Persian Qanat",
-      "pitch": "Unpack the terrifying daily craft of medieval Iranian tunnelers who hand-dug subterranean aqueducts in total darkness, watching candle flames to detect lethal gas pockets.",
-      "status": "proposed"
-    },
-    "fc5c78f2": {
-      "attempts": 0,
-      "title": "What Did a 14th-Century Cairo Street Cook Actually Sell?",
-      "pitch": "Step into the world's most populous medieval city using Mamluk market-inspection records to see the cheap, fast, and surprisingly regulated meals everyday laborers bought on the street.",
-      "status": "proposed"
-    },
-    "202d6617": {
-      "attempts": 0,
-      "title": "How Did Cliff-Dwelling Puebloans Get Water in a Bone-Dry Desert?",
-      "pitch": "Discover how 13th-century Mesa Verde families captured and purified every trickle of moisture using ingenious sand cisterns, seep collection pots, and canyon hydrology.",
-      "status": "proposed"
-    },
-    "ef644f20": {
-      "attempts": 0,
-      "title": "What Was It Like to Guide a 19th-Century Sahara Salt Caravan?",
-      "pitch": "Follow a Tuareg caravan leader navigating thousands of pack camels across shifting dunes through nighttime star reckoning, dry dates, and tightly rationed water bags.",
-      "status": "proposed"
-    },
-    "82cfc0e1": {
-      "work_slug": "20261215-82cfc0e1-a1",
-      "attempts": 1,
-      "title": "How Did Swahili Sailors Survive 40 Days Across the Indian Ocean?",
-      "pauses": 0,
-      "pitch": "Viewers will discover the cramped, monsoon-buffeted daily reality of ordinary merchant crews navigating between Kilwa and India on dried shark, rain catchment, and relentless bilge-bailing shifts.",
-      "status": "produced"
-    },
-    "362b1ebd": {
-      "work_slug": "20261203-362b1ebd-a1",
-      "attempts": 1,
-      "title": "How Did Edo Commoners Survive 35°C Summers Without AC?",
-      "pauses": 0,
-      "pitch": "Viewers will discover how 18th-century Tokyo apartment renters combated sweltering humidity using architectural wind tunnels, street sprinklers, and bamboo sleeping mats documented in municipal records.",
-      "status": "produced"
-    },
-    "c3165391": {
-      "attempts": 0,
-      "title": "How Did Renaissance Venice Get Fresh Water in a Salt Lagoon?",
-      "pitch": "This explainer uncovers how hundreds of underground sand filters built beneath the city's public squares turned murky rain runoff into clean drinking water for over 150,000 islanders.",
-      "status": "proposed"
-    },
-    "4ef23bfc": {
-      "attempts": 0,
-      "title": "What Did Ordinary Families Eat in 10th-Century Baghdad?",
-      "pitch": "Using Abbasid market inspector handbooks and family wage records, this episode reveals the fragrant stews, flatbreads, and street-cart chickpeas that actually filled everyday dinner bowls during the Islamic Golden Age.",
-      "status": "proposed"
-    },
-    "76037320": {
-      "attempts": 0,
-      "title": "What Did Londoners Actually Do at Night in Pitch Darkness?",
-      "pitch": "Explore how 16th-century city dwellers navigated unlit alleys using cheap tallow dips, hired torchboys, and church bells while avoiding open gutters and curfews.",
-      "status": "proposed"
-    },
-    "3208e2e6": {
-      "work_slug": "20261201-3208e2e6-a1",
-      "attempts": 1,
-      "title": "Why You Couldn't Get a Full Night's Sleep in Ancient Rome",
-      "pauses": 0,
-      "pitch": "Use legal records, archaeological digs, and tenant complaints to experience the unrelenting noise, crowded multi-story tenements, and nighttime street chaos of 1st-century Rome.",
-      "status": "produced"
-    },
-    "300c13bc": {
-      "work_slug": "20261210-300c13bc-a2",
-      "attempts": 2,
-      "title": "Why You Wouldn't Last a Day as an Aztec Porter",
-      "pauses": 0,
-      "pitch": "Drawing on tribute codices and Spanish eyewitness logs, this episode walks viewers through the brutal reality of the tlamemeh who carried 50-pound cargo loads across 30 miles of mountain terrain entirely on foot.",
-      "status": "produced"
-    },
-    "ba08f07d": {
-      "attempts": 0,
-      "title": "How Did 18th-Century Korean Villagers Sleep at -15°C?",
-      "pitch": "Viewers will learn how Joseon commoners engineered underfloor ondol flues beneath paper-lined rooms to survive freezing winters without succumbing to smoke or house fires.",
-      "status": "proposed"
-    },
-    "3bd2ac36": {
-      "work_slug": "20261217-3bd2ac36-a1",
-      "attempts": 1,
-      "title": "Why Did Ancient Sumerian Laborers Drink 3 Liters of Beer a Day?",
-      "pauses": 0,
-      "pitch": "Viewers will learn why thick, soupy barley ale was the safest and most calorie-dense fuel for canal workers, backed by surviving cuneiform wage and ration tablets.",
-      "status": "in_progress"
-    },
-    "e38cd3dc": {
-      "attempts": 0,
-      "title": "What Was It Like to Be a Scribe in 15th-Century Timbuktu?",
-      "pitch": "Follow an ordinary West African copyist battling dry desert winds, sourcing costly imported paper, and mixing soot ink to make an everyday living in the Mali Empire's scholarly quarter.",
-      "status": "proposed"
-    },
-    "9b4b099a": {
-      "attempts": 0,
-      "title": "Why Did Ancient Egyptian Quarrymen Call in Sick?",
-      "pitch": "A 3,200-year-old limestone attendance tablet from Deir el-Medina reveals the surprisingly relatable excuses royal tomb builders used to skip work, from brewing ritual beer to caring for a sick wife.",
-      "status": "proposed"
-    }
-  },
-  "scheduled": [],
-  "recent_styles": [
-    "doodle",
-    "doodle",
-    "doodle",
-    "doodle",
-    "doodle"
   ]
 }
